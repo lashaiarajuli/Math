@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="store.css">
+
+
+  <script src="https://kit.fontawesome.com/948978ab05.js" crossorigin="anonymous"></script>
+
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+
+
+  <title>Math</title>
+
+
+
+</head>
+
+<body>
+
+  <!-- HEADER SECTION -------------HEADER SECTION -------------HEADER SECTION -----------------HEADER SECTION ----------- -->
+  <!-- HEADER SECTION -------------HEADER SECTION -------------HEADER SECTION -----------------HEADER SECTION ----------- -->
+  <!-- HEADER SECTION -------------HEADER SECTION -------------HEADER SECTION -----------------HEADER SECTION ----------- -->
+
+
+  <header>
+
+    <h1 id="logo">Math.</h1>
+
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Review</a>
+      <a href="#">Contact</a>
+    </nav>
+
+  </header>
+
+  <!-- HOME SECTION ----------------------HOME SECTION ------------------HOME SECTION --------------------------HOME SECTION -->
+  <!-- HOME SECTION ----------------------HOME SECTION ------------------HOME SECTION --------------------------HOME SECTION -->
+  <!-- HOME SECTION ----------------------HOME SECTION ------------------HOME SECTION --------------------------HOME SECTION -->
+
+  <section id="home">
+
+    <div class="wrap">
+
+      <!-- #FIRST DIV ---------- SIMPLE CALCULATOR -----------SIMPLE CALCULATOR------SIMPLE CALCULATOR----  -->
+
+      <div id="first">
+
+        <i class='bx bxs-calculator img'></i>
+
+        <h1>Simple Calulator</h1>
+
+        <div class="addition">
+          <input type="text" id="add-first">
+          <p><span>+</span></p>
+          <input type="text" id="add-second">
+          <p class="equal"><span>=</span></p>
+          <p class="result"></p>
+        </div>
+
+        <div class="subtraction">
+          <input type="text" id="sub-first">
+          <p><span>-</span></p>
+          <input type="text" id="sub-second">
+          <p class="equal"><span>=</span></p>
+          <p class="result"></p>
+        </div>
+
+        <div class="multiplication">
+          <input type="text" id="mul-first">
+          <p><span>*</span></p>
+          <input type="text" id="mul-second">
+          <p class="equal"><span>=</span></p>
+          <p class="result"></p>
+        </div>
+
+        <div class="division">
+          <input type="text" id="div-first">
+          <p><span>/</span></p>
+          <input type="text" id="div-second">
+          <p class="equal"><span>=</span></p>
+          <p class="result"></p>
+        </div>
+
+      </div>
+
+      <!-- #SECOND DIV ---------- Squaring a number ------- Squaring a number----------- Squaring a number--- -->
+
+      <div id="second">
+
+        <p class="img">x<sup> 2</sup></p>
+
+        <h1>Squar of a Number</h1>
+
+        <div class="second-wrap">
+          <p>Enter the <br>Number:</p>
+          <input type="text" id="squar-in">
+        </div>
+
+        <div class="button-wrap">
+          <button id="squar-but">Submit</button>
+
+          <p id="result"></p>
+
+        </div>
+      </div>
+
+      <!-- #THIRD DIV - --------------Random Number----------------------Random Number---------------------Random Number-------------------->
+
+      <div id="third">
+
+        <i class="fa fa-random img" aria-hidden="true"></i>
+
+        <h1>Random Number</h1>
+
+        <div class="input-div">
+
+          <div class="thirdInputDiv">
+
+            <div class="first-input">
+              <p>From:</p>
+              <input type="text" id="third-first-input">
+            </div>
+
+            <div class="second-input">
+              <p>To:</p>
+              <input type="text" id="third-second-input">
+            </div>
+
+          </div>
+
+          <button id="third-button">Show Me</button>
+
+        </div>
+
+
+        <p id="third-result"></p>
+
+      </div>
+
+      <!-- #FOURTH DIV - --------Number Exponentiation----------Number Exponentiation------Number Exponentiation---------->
+
+      <div id="fourth">
+
+        <p class="img">x<sup> 3</sup></p>
+
+        <h1>Number Exponentiation</h1>
+
+        <div class="fourth-content">
+
+          <div class="fi">
+            <p>number</p>
+            <input type="text" id="ffi">
+          </div>
+
+          <div class="si">
+            <p>exponent</p>
+            <input type="text" id="fsi">
+          </div>
+
+          <p class="fourthEq">=</p>
+
+          <div class="fr">
+            <p>result</p>
+            <p id="fourth-result"></p>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- #FIFTH DIV - --------Number Square Root---------------Number Square Root---------------Number Square Root------------>
+
+      <div id="fifth">
+
+        <i class="fa-solid fa-square-root-variable img"></i>
+
+        <h1>Number Square Root</h1>
+
+        <div class="fifth-wrap">
+          <p>Enter the <br>Number:</p>
+          <input type="text" id="fifth-input">
+        </div>
+
+        <div class="button-wrap">
+          <button id="fifth-but">Submit</button>
+          <p class="fifth-result"></p>
+        </div>
+
+      </div>
+
+      <!-- #SIXTH DIV - --------------------------------------------------------------------------------->
+
+      <div id="sixth">
+
+        <i class="ri-percent-line img"></i>
+
+        <h1>Percentage</h1>
+
+        <div class="sixth-content">
+
+          <div class="number-div">
+            <p>number</p>
+            <input type="text" id="sixthNumberInput">
+          </div>
+
+          <div class="percent-div">
+            <input type="text" id="sixthPercentInput">
+            <p>%</p>
+          </div>
+
+          <p id="sixthEqual">=</p>
+          <p id="sixthResult"></p>
+
+        </div>
+
+
+      </div>
+
+
+    </div>
+
+  </section>
+
+
+
+  <script src="java.js" defer></script>
+
+</body>
+
+</html>
